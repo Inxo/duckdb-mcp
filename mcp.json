@@ -1,0 +1,16 @@
+{
+  "name": "duckdb-mcp",
+  "version": "1.0.0",
+  "description": "DuckDB MCP server for SQL analytics",
+  "license": "MIT",
+  "server": {
+    "command": "duckdb-mcp",
+    "args": ["${DB_PATH}"],
+    "env": {
+      "DB_PATH": {
+        "description": "Path to DuckDB database file",
+        "default": ":memory:"
+      }
+    }
+  }
+}

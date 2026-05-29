@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "duckdb-mcp": {
+      "command": "/Users/inxo/Sites/duckdb/mcp/duckdb-mcp",
+      "args": ["data/test.dduckb"]
+    }
+  }
+}

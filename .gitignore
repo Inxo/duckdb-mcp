@@ -1,0 +1,11 @@
+.env
+.env.local
+.env.*.local
+
+duckdb-mcp
+*.db
+*.wal
+.DS_Store
+.idea
+data
+libduckdb-osx-universal
